@@ -34,6 +34,7 @@ By default, the following configuration apply:
         "maxAge": "24h",
         "exclude": []
       }
+    }
   }
 }
 ```
