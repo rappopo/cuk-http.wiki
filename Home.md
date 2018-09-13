@@ -3,5 +3,5 @@ Table of Contents:
 - [Install & Setup](Install-&-Setup)
 - [Features](Features)
 - [Helpers](Helpers)
-- [HTTP Middleware](HTTP-Middleware)
+- [Middleware](Middleware)
 - [Task](Task)
