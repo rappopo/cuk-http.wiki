@@ -60,6 +60,6 @@ Configuration properties:
     - `opts`: [minifier options](https://github.com/kangax/html-minifier#options-quick-reference)
 - `cuks`: where all settings related to other packages reside
   - `task`: settings for [CUK Task](https://github.com/rappopo/cuk-task)
-    - `clearUploadDir`: remove old uploaded files
+    - `clearUploadDir`: remove old uploaded files. [More](Task#httpclearuploaddir)
       - `maxAge`: how long is a file considered to be old enough to trash
       - `exclude`: exclude files or directories related to the upload directory above. Exclude anything that match `<excluded/dir/file>*`
